@@ -2902,6 +2902,20 @@ dependencies = [
 ]
 
 [[package]]
+name = "interior-rodata-target"
+version = "0.1.0"
+dependencies = [
+ "harness",
+]
+
+[[package]]
+name = "interior-text-target"
+version = "0.1.0"
+dependencies = [
+ "harness",
+]
+
+[[package]]
 name = "io-uring"
 version = "0.7.15"
 source = "registry+https://github.com/rust-lang/crates.io-index"
@@ -4541,6 +4555,13 @@ dependencies = [
  "libc",
  "untrusted",
  "windows-sys 0.52.0",
+]
+
+[[package]]
+name = "rodata-address-zero"
+version = "0.1.0"
+dependencies = [
+ "harness",
 ]
 
 [[package]]

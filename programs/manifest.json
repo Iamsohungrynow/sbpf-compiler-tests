@@ -29,6 +29,18 @@
       "benchmarks": []
     },
     {
+      "name": "rodata-address-zero",
+      "benchmarks": []
+    },
+    {
+      "name": "interior-rodata-target",
+      "benchmarks": []
+    },
+    {
+      "name": "interior-text-target",
+      "benchmarks": []
+    },
+    {
       "name": "const-rodata",
       "benchmarks": [
         {
